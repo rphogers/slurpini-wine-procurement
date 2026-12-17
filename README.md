@@ -64,7 +64,6 @@ $$\text{Log-Price Value Index} = \frac{\text{Rating}}{\ln(\text{Price})}$$
 
 ---
 
-Markdown
 ## Getting Started
 
 1. **Clone the repository:**
