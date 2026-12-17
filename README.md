@@ -14,7 +14,7 @@ slurpini-wine-procurement/
 ├── data/
 │   ├── raw/                     # Original Vivino Excel export (16 sheets)
 │   └── processed/               # Cleaned & enriched Italian wine dataset (CSV)
-├── images/                      # High-resolution visualisations used in reporting
+├── images/                      # High-resolution visualizations used in reporting
 ├── notebooks/
 │   └── slurpini_analysis.ipynb  # End-to-end ETL, statistical validation & B2B strategy
 ├── src/
@@ -64,20 +64,32 @@ $$\text{Log-Price Value Index} = \frac{\text{Rating}}{\ln(\text{Price})}$$
 
 ---
 
+Markdown
 ## Getting Started
 
 1. **Clone the repository:**
+
    ```bash
-   git clone https://github.com/rphogers/slurpini-wine-procurement.git
+   git clone [https://github.com/rphogers/slurpini-wine-procurement.git](https://github.com/rphogers/slurpini-wine-procurement.git)
    cd slurpini-wine-procurement
    ```
 
-2. **Create a virtual environment and install dependencies:**
+2. **Create and activate a virtual environment:**
+
    ```bash
    python -m venv .venv
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+   # Windows (PowerShell):
+   .\.venv\Scripts\Activate.ps1
+   # macOS / Linux:
+   source .venv/bin/activate
+   ```
+
+3. **Install dependencies:**
+
+   ```bash
    pip install -r requirements.txt
    ```
 
-3. **Run the notebook:**
-   Open `notebooks/slurpini_analysis.ipynb` in VS Code or Jupyter and run all cells.
+4. **Run the notebook:**
+   Open `notebooks/slurpini_analysis.ipynb` in VS Code or Jupyter, select the `.venv` kernel, and run all cells.
+````
